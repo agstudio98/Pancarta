@@ -1,3 +1,57 @@
-/* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
 
-@import 'tailwindcss';
+@theme {
+  --color-primary-light: #ffffff;
+  --color-secondary-light: #e0f2fe; /* Light Blue 100 */
+  --color-accent-light: #0ea5e9;    /* Sky 500 */
+  --color-text-light: #1e293b;
+
+  --font-logo: 'Righteous', cursive;
+  --font-base: 'Ysabeau Infant', sans-serif;
+}
+
+/* Base Styles */
+@layer base {
+  body {
+    @apply bg-primary-light text-text-light font-base transition-colors duration-500 ease-in-out;
+  }
+
+  h1, h2, h3, h4, h5, h6, a, p {
+    @apply font-base;
+  }
+  
+  .font-logo {
+    font-family: var(--font-logo);
+  }
+}
+
+/* Glassmorphism & Cloudcore Custom Utilities */
+@utility glass {
+  @apply bg-white/40 backdrop-blur-md border border-white/30 shadow-[0_8px_32px_0_rgba(31,38,135,0.07)];
+}
+
+@utility glass-card {
+  @apply glass rounded-2xl p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:bg-white/50 hover:border-white/50;
+}
+
+@utility nav-glass {
+  @apply bg-white/80 backdrop-blur-lg border-b border-white/20 shadow-sm sticky top-0 z-50 transition-all duration-500;
+}
+
+@utility btn-primary {
+  @apply px-4 py-2 rounded-lg font-bold text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:from-cyan-600 hover:to-blue-600 transition-all duration-300 shadow-lg hover:shadow-xl active:scale-95;
+}
+
+@utility cloudcore-bg {
+  @apply bg-gradient-to-br from-[#f0f9ff] via-[#e0f2fe] to-[#bae6fd];
+}
+
+@utility animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}

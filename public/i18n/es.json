@@ -1,0 +1,104 @@
+{
+  "NAVBAR": {
+    "HOME": "Inicio",
+    "CATALOG": "Catálogo",
+    "SUPPORT": "Soporte",
+    "LOGIN": "Acceder"
+  },
+  "HOME": {
+    "SLOGAN": "Los mejores productos de almacén a tu puerta.",
+    "WHO": "¿Quiénes somos?",
+    "WHO_DESC": "Pancarta es tu minimercado de confianza en Av. Tafi 500, Alta Córdoba. Ofrecemos artículos de primera necesidad con la mejor atención.",
+    "SERVICES": "Nuestros Servicios",
+    "TIMELINE": "Nuestra Historia",
+    "TIMELINE_DATA": {
+      "ITEM1_TITLE": "2010 - Los Inicios",
+      "ITEM1_DESC": "Abrimos nuestras puertas como un pequeño almacén de barrio.",
+      "ITEM2_TITLE": "2018 - Crecimiento",
+      "ITEM2_DESC": "Ampliamos nuestro local en Av. Tafi 500 para ofrecer más variedad de productos.",
+      "ITEM3_TITLE": "2026 - Innovación",
+      "ITEM3_DESC": "Lanzamos nuestra plataforma online para llevar nuestros productos a tu hogar."
+    },
+    "TOP": "Ofertas Destacadas",
+    "EVENTS": "Próximos Eventos",
+    "EVENTS_DATA": {
+      "MONTH": "ABR",
+      "DAY": "15",
+      "TITLE": "Gran Sorteo Aniversario",
+      "DESC": "Festejamos nuestros años en Alta Córdoba. Con tu compra mayor a $5000, participás por un chango lleno de productos.",
+      "DETAILS": "Ver Detalles"
+    },
+    "PAYS": "Medios de Pago",
+    "GO": "Averiguar",
+    "VIEW_CATALOG": "Ver Catálogo",
+    "CARROUSEL": {
+      "SLIDE1_TITLE": "Productos Frescos",
+      "SLIDE1_DESC": "Recibimos mercadería todos los días.",
+      "SLIDE2_TITLE": "Ofertas de Fin de Semana",
+      "SLIDE2_DESC": "Aprovechá los descuentos exclusivos.",
+      "SLIDE3_TITLE": "Cuidado Personal",
+      "SLIDE3_DESC": "Todo lo que necesitas para vos."
+    },
+    "SLOGANS": {
+      "QUALITY_TITLE": "Calidad Asegurada",
+      "QUALITY_DESC": "Seleccionamos cada producto pensando en tu bienestar y el de tu familia.",
+      "OPEN_TITLE": "Siempre Abierto",
+      "OPEN_DESC": "Horarios extendidos para que nunca te falte lo esencial cuando más lo necesitas.",
+      "NEAR_TITLE": "Cerca Tuyo",
+      "NEAR_DESC": "Ubicados en el corazón de Alta Córdoba, en Av. Tafi 500. A un paso de tu hogar."
+    }
+  },
+  "CATALOG": {
+    "TITLE": "Nuestro Catálogo",
+    "FILTER": "Filtrar por",
+    "SEARCH_PLACEHOLDER": "Buscar productos...",
+    "ADD_CART": "Comprar",
+    "CONFIRM": "Confirmar Pedido"
+  },
+  "SUPPORT": {
+    "TITLE": "Soporte",
+    "CHAT": "Chat de Soporte",
+    "HISTORY": "Historial de Reclamos",
+    "MSG_PLACEHOLDER": "Escribe tu consulta aquí...",
+    "CHAT_WELCOME": "¡Hola! Soy el asistente virtual de Pancarta. ¿En qué te puedo ayudar hoy?",
+    "CLAIM_PREFIX": "Reclamo",
+    "STATUS_REVIEW": "En revisión",
+    "STATUS_RESOLVED": "Resuelto",
+    "CLAIMS": {
+      "BAD_CONDITION": "Producto en mal estado",
+      "DELIVERY_DELAY": "Demora en entrega"
+    }
+  },
+  "USER": {
+    "TITLE": "Mi Cuenta",
+    "LOGIN": "Iniciar Sesión",
+    "SIGNUP": "Registrarse",
+    "EMAIL": "Correo electrónico",
+    "PASSWORD": "Contraseña",
+    "NAME": "Nombre completo",
+    "CONTINUE": "Continuar",
+    "SWITCH_SIGNUP": "¿No tienes cuenta? Regístrate",
+    "SWITCH_LOGIN": "¿Ya tienes cuenta? Inicia sesión",
+    "LOGIN_TITLE": "Bienvenido",
+    "LOGIN_DESC": "Accede para disfrutar de promociones exclusivas.",
+    "LOGIN_BTN": "Continuar con Google",
+    "MAINTENANCE": "Conexión no disponible, en mantenimiento."
+  },
+  "PRODUCTS": {
+    "YERBA": { "NAME": "Yerba Mate", "DESC": "Con palo, ideal para mate." },
+    "SUGAR": { "NAME": "Azúcar Refinada", "DESC": "Azúcar blanca de primera." },
+    "OIL": { "NAME": "Aceite Girasol", "DESC": "Aceite puro 1L." },
+    "PASTA": { "NAME": "Fideos Tallarín", "DESC": "Pasta de trigo candeal." },
+    "SOAP": { "NAME": "Jabón Líquido", "DESC": "Para ropa delicada, 3L." },
+    "BLEACH": { "NAME": "Lavandina", "DESC": "Máxima pureza 1L." },
+    "SHAMPOO": { "NAME": "Shampoo Vital", "DESC": "Cuidado capilar 400ml." },
+    "DEODORANT": { "NAME": "Desodorante", "DESC": "Protección 24hs." },
+    "COFFEE": { "NAME": "Café Molido", "DESC": "Café tostado intenso." },
+    "COOKIES": { "NAME": "Galletas Dulces", "DESC": "Sabor vainilla y chocolate." }
+  },
+  "FOOTER": {
+    "RIGHTS": "© 2026 Pancarta. Desarrollado por Ag Studio's.",
+    "LINKS": "Enlaces",
+    "SOCIAL": "Redes"
+  }
+}

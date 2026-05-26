@@ -1,0 +1,104 @@
+{
+  "NAVBAR": {
+    "HOME": "Home",
+    "CATALOG": "Catalog",
+    "SUPPORT": "Support",
+    "LOGIN": "Login"
+  },
+  "HOME": {
+    "SLOGAN": "The best grocery products at your door.",
+    "WHO": "Who are we?",
+    "WHO_DESC": "Pancarta is your trusted minimarket at Av. Tafi 500, Alta Córdoba. We offer essential items with the best customer service.",
+    "SERVICES": "Our Services",
+    "TIMELINE": "Our History",
+    "TIMELINE_DATA": {
+      "ITEM1_TITLE": "2010 - The Beginnings",
+      "ITEM1_DESC": "We opened our doors as a small neighborhood grocery store.",
+      "ITEM2_TITLE": "2018 - Growth",
+      "ITEM2_DESC": "We expanded our store at Av. Tafi 500 to offer more variety of products.",
+      "ITEM3_TITLE": "2026 - Innovation",
+      "ITEM3_DESC": "We launched our online platform to bring our products to your home."
+    },
+    "TOP": "Top Offers",
+    "EVENTS": "Upcoming Events",
+    "EVENTS_DATA": {
+      "MONTH": "APR",
+      "DAY": "15",
+      "TITLE": "Grand Anniversary Giveaway",
+      "DESC": "We celebrate our years in Alta Córdoba. With your purchase over $5000, you participate for a shopping cart full of products.",
+      "DETAILS": "View Details"
+    },
+    "PAYS": "Payment Methods",
+    "GO": "Go",
+    "VIEW_CATALOG": "View Catalog",
+    "CARROUSEL": {
+      "SLIDE1_TITLE": "Fresh Products",
+      "SLIDE1_DESC": "We receive goods every day.",
+      "SLIDE2_TITLE": "Weekend Offers",
+      "SLIDE2_DESC": "Take advantage of exclusive discounts.",
+      "SLIDE3_TITLE": "Personal Care",
+      "SLIDE3_DESC": "Everything you need for yourself."
+    },
+    "SLOGANS": {
+      "QUALITY_TITLE": "Assured Quality",
+      "QUALITY_DESC": "We select each product thinking of your well-being and that of your family.",
+      "OPEN_TITLE": "Always Open",
+      "OPEN_DESC": "Extended hours so you never lack the essentials when you need them most.",
+      "NEAR_TITLE": "Near You",
+      "NEAR_DESC": "Located in the heart of Alta Córdoba, at Av. Tafi 500. One step away from your home."
+    }
+  },
+  "CATALOG": {
+    "TITLE": "Our Catalog",
+    "FILTER": "Filter by",
+    "SEARCH_PLACEHOLDER": "Search products...",
+    "ADD_CART": "Buy",
+    "CONFIRM": "Confirm Order"
+  },
+  "SUPPORT": {
+    "TITLE": "Support",
+    "CHAT": "Support Chat",
+    "HISTORY": "Claims History",
+    "MSG_PLACEHOLDER": "Type your query here...",
+    "CHAT_WELCOME": "Hello! I am the Pancarta virtual assistant. How can I help you today?",
+    "CLAIM_PREFIX": "Claim",
+    "STATUS_REVIEW": "Under review",
+    "STATUS_RESOLVED": "Resolved",
+    "CLAIMS": {
+      "BAD_CONDITION": "Product in bad condition",
+      "DELIVERY_DELAY": "Delivery delay"
+    }
+  },
+  "USER": {
+    "TITLE": "My Account",
+    "LOGIN": "Login",
+    "SIGNUP": "Sign Up",
+    "EMAIL": "Email address",
+    "PASSWORD": "Password",
+    "NAME": "Full name",
+    "CONTINUE": "Continue",
+    "SWITCH_SIGNUP": "Don't have an account? Sign up",
+    "SWITCH_LOGIN": "Already have an account? Login",
+    "LOGIN_TITLE": "Welcome",
+    "LOGIN_DESC": "Access to enjoy exclusive promotions.",
+    "LOGIN_BTN": "Continue with Google",
+    "MAINTENANCE": "Connection unavailable, under maintenance."
+  },
+  "PRODUCTS": {
+    "YERBA": { "NAME": "Yerba Mate", "DESC": "With stems, ideal for yerba mate." },
+    "SUGAR": { "NAME": "Refined Sugar", "DESC": "First-quality white sugar." },
+    "OIL": { "NAME": "Sunflower Oil", "DESC": "1L pure oil." },
+    "PASTA": { "NAME": "Noodles", "DESC": "Durum wheat pasta." },
+    "SOAP": { "NAME": "Liquid Soap", "DESC": "For delicate clothes, 3L." },
+    "BLEACH": { "NAME": "Bleach", "DESC": "Maximum purity 1L." },
+    "SHAMPOO": { "NAME": "Vital Shampoo", "DESC": "Hair care 400ml." },
+    "DEODORANT": { "NAME": "Deodorant", "DESC": "24h protection." },
+    "COFFEE": { "NAME": "Ground Coffee", "DESC": "Intense roasted coffee." },
+    "COOKIES": { "NAME": "Sweet Cookies", "DESC": "Vanilla and chocolate flavor." }
+  },
+  "FOOTER": {
+    "RIGHTS": "© 2026 Pancarta. Developed by Ag Studio's.",
+    "LINKS": "Links",
+    "SOCIAL": "Socials"
+  }
+}
